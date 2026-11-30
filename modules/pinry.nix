@@ -9,6 +9,5 @@
     enable = true;
     domain = "pins.jaysa.net";
     secretKeyFile = config.age.secrets.pinry-secret-key.path;
-    allowRegistrations = true;
   };
 }
