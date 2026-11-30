@@ -7,7 +7,7 @@
 
   services.pinry = {
     enable = true;
-    domain = "pins.jaysa.net";
+    domain = "pin.jaysa.net";
     secretKeyFile = config.age.secrets.pinry-secret-key.path;
   };
 }
