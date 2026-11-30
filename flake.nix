@@ -24,6 +24,10 @@
       url = "github:jaysa68/jaysa.net-blog";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    pinry = {
+      url = "github:jaysa68/pinry";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     agenix = {
       url = "github:ryantm/agenix";
       inputs.nixpkgs.follows = "nixpkgs";

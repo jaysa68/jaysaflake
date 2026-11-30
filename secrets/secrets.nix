@@ -7,4 +7,8 @@ in
     jaysa
     tiffany
   ];
+  "pinry-secret-key.age".publicKeys = [
+    jaysa
+    tiffany
+  ];
 }
