@@ -373,6 +373,26 @@
         "type": "github"
       }
     },
+    "pinry": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796030522,
+        "narHash": "sha256-PsqbnEIV9Kg9Mx47vYCzHNN/Hm1PA+YNcQmp1ptk2EU=",
+        "owner": "jaysa68",
+        "repo": "pinry",
+        "rev": "fd2dac6dd10b1ada308ecd7ad5a9aa02387233a7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "jaysa68",
+        "repo": "pinry",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "agenix": "agenix",
@@ -385,7 +405,8 @@
         "nix-minecraft": "nix-minecraft",
         "nixpkgs": "nixpkgs_4",
         "nixvim": "nixvim",
-        "nur": "nur"
+        "nur": "nur",
+        "pinry": "pinry"
       }
     },
     "systems": {
