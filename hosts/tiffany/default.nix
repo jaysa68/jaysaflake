@@ -11,6 +11,7 @@
     ../../modules/matrix.nix
     ../../modules/webhost.nix
     ../../modules/rss.nix
+    ../../modules/karakeep.nix
   ];
 
   boot.loader.systemd-boot.enable = true;
