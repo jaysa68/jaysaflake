@@ -22,6 +22,10 @@
             installation_mode = "force_installed";
             updates_disabled = true;
           };
+          "{d9a16cee-f53a-40ba-9f25-f8a76a91b4fb}" = {
+            install_url = moz "add-to-pinry";
+            installation_mode = "force_installed";
+          };
         };
       "3rdparty".Extensions = {
         "uBlock0@raymondhill.net".adminSettings = {
