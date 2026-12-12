@@ -15,6 +15,7 @@ let
     mkdir -p $out/mods
     ln -s ${atm10a}/mods/* $out/mods
     rm $out/mods/CrashAssistant-*.jar
+    rm $out/mods/oritechsablecompat-*.jar
     ln -s ${grieflogger} $out/mods/grieflogger-1.2.10-1.21.1-neoforge.jar
   '';
   #requested by daltostar on 11/22/2026 to make flight work
