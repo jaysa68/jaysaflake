@@ -50,6 +50,10 @@
         "jaysa.net" = "user";
         "@jaysa:jaysa.net" = "admin";
       };
+      bridge.backfill.forward_limits.initial = {
+        channel = 10000;
+        dm = 10000;
+      };
     };
   };
   services.caddy.virtualHosts."chat.jaysa.net".extraConfig = ''
